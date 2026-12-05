@@ -39,6 +39,10 @@ Ask for a translation and name the tone, or let the agent infer it:
 
 When no tone is named and the source does not make it obvious, the skill uses Business Daily and says so.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
-[CC0 1.0](LICENSE). No rights reserved.
+[CC0 1.0](LICENSE). No rights reserved. Everything in this repository is in the public domain, including the example texts in `skills/translate-en-ko/examples/`.
