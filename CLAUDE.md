@@ -11,9 +11,6 @@ skills/translate-en-ko/
     business-formal.md         # 10-K / 사업보고서 register
     business-daily.md          # business brief register
     internet-casual.md         # 음슴체 community register
-.claude-plugin/
-  plugin.json                  # makes the repo installable as a Claude Code plugin
-  marketplace.json             # single-plugin marketplace, installed from the GitHub repo
 ```
 
 ## Conventions

@@ -10,22 +10,20 @@ An agent skill for translating between English and Korean in one of three tones.
 
 ## Install
 
-Everything installs from GitHub: [github.com/team-mirae/translate-en-ko](https://github.com/team-mirae/translate-en-ko).
+Paste this into a shell, or hand it to your agent. Set `REF` to a commit SHA to pin a version, and `DEST` to your agent's skills directory.
 
-**Claude Code**
-
-```
-/plugin marketplace add team-mirae/translate-en-ko
-/plugin install translate-en-ko@translate-en-ko
-```
-
-**Other agents**
-
-```
-git clone https://github.com/team-mirae/translate-en-ko
+```sh
+REF=main                  # or a pinned commit SHA
+DEST=~/.claude/skills     # your agent's skills directory
+tmp=$(mktemp -d) \
+  && git clone -q https://github.com/team-mirae/translate-en-ko "$tmp" \
+  && git -C "$tmp" checkout -q "$REF" \
+  && mkdir -p "$DEST" && rm -rf "$DEST/translate-en-ko" \
+  && cp -R "$tmp/skills/translate-en-ko" "$DEST/" \
+  && rm -rf "$tmp"
 ```
 
-Then copy `skills/translate-en-ko/` into your agent's skills directory (e.g. `~/.claude/skills/`).
+Run it again to update.
 
 ## Use
 
