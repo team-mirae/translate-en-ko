@@ -13,7 +13,7 @@ skills/translate-en-ko/
     internet-casual.md         # 음슴체 community register
 .claude-plugin/
   plugin.json                  # makes the repo installable as a Claude Code plugin
-  marketplace.json             # single-plugin marketplace pointing at this repo
+  marketplace.json             # single-plugin marketplace, installed from the GitHub repo
 ```
 
 ## Conventions

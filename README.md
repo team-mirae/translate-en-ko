@@ -1,6 +1,6 @@
 # translate-en-ko
 
-An [Agent Skill](https://agentskills.io) for translating between English and Korean in one of three tones.
+An agent skill for translating between English and Korean in one of three tones.
 
 | Tone | Korean register | English register |
 |---|---|---|
@@ -10,20 +10,22 @@ An [Agent Skill](https://agentskills.io) for translating between English and Kor
 
 ## Install
 
-**Claude Code (plugin)**
+Everything installs from GitHub: [github.com/team-mirae/translate-en-ko](https://github.com/team-mirae/translate-en-ko).
+
+**Claude Code**
 
 ```
 /plugin marketplace add team-mirae/translate-en-ko
 /plugin install translate-en-ko@translate-en-ko
 ```
 
-**Any agent that reads Agent Skills** (Claude Code, Codex, Gemini CLI, Cursor, …)
+**Other agents**
 
 ```
-npx skills add team-mirae/translate-en-ko
+git clone https://github.com/team-mirae/translate-en-ko
 ```
 
-Or copy `skills/translate-en-ko/` into your agent's skills directory (e.g. `~/.claude/skills/`).
+Then copy `skills/translate-en-ko/` into your agent's skills directory (e.g. `~/.claude/skills/`).
 
 ## Use
 
