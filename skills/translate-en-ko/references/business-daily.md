@@ -35,6 +35,7 @@ Facts stay plain and direct; only opinions, forecasts and judgments go indirect.
 - Hanja one-letter country names in headlines: 美, 中, 日, 韓, 獨, 英.
 - Arrows and symbols in bullets: ↑, ↓, →, +/-, vs.
 - Numbers compact: 4.2조원, 1,200억원, 15.3%.
+- Write amounts with Arabic numerals before the scale word: **1만원**, 1억원, 1천만원, 1조원. If an amount is written in Hangul, a leading one is always spelled out: **일만원**, 일억원, 일천만원, 일조원 — never 만원, 억원, 천만원 alone for "10,000 won", "100 million won", etc. Bare scale words are only for units, as in (단위: 백만원) or 억원 단위.
 
 ### Vocabulary
 

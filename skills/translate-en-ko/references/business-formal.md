@@ -53,6 +53,7 @@ Facts stay plain and direct ("매출액은 12% 증가하였습니다"); only opi
 ### Numbers
 
 - Use 원 with 백만원 or 억원 units as the document does; in tables, state the unit once: (단위: 백만원).
+- Write amounts with Arabic numerals before the scale word: **1만원**, 1억원, 1천만원, 1조원. If an amount is written in Hangul, a leading one is always spelled out: **일만원**, 일억원, 일천만원, 일조원 — never 만원, 억원, 천만원 alone for "10,000 won", "100 million won", etc. Bare scale words are only for units, as in (단위: 백만원) or 억원 단위.
 - Thousands separators always. Percentages with 전년 대비 / 전년 동기 대비, never 比 or YoY.
 
 ### Never
