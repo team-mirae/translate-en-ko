@@ -1,6 +1,6 @@
 ---
 name: translate-en-ko
-description: Translate text between English and Korean in one of three tones — Business Formal (10-K / 사업보고서 register, 당사·금일·합니다), Business Daily (business brief register, 이다/하다 and 개조식 -으로 판단됨), or Internet Casual (음슴체 -임/-아님, ㅇㅇ/ㅇㅋ, never 반말). Use when the user asks to translate, localize, or rewrite text EN→KO or KO→EN, or to convert Korean text between these tones.
+description: Translate text between English and Korean in one of three tones — Business Formal (10-K / 사업보고서 register, 당사·본인·금일·합니다), Business Daily (business brief register, 이다/하다 and 개조식 -으로 판단됨), or Internet Casual (음슴체 -임/-아님, ㅇㅇ/ㅇㅋ, never 반말). Use when the user asks to translate, localize, or rewrite text EN→KO or KO→EN, or to convert Korean text between these tones.
 ---
 
 # translate-en-ko

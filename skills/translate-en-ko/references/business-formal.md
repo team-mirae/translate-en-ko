@@ -20,12 +20,19 @@ Prefer Sino-Korean formal terms over everyday words.
 | 오늘 / 내일 / 어제 | 금일 / 익일 / 전일 |
 | 올해 / 작년 / 내년 | 금년(도) / 전년(도) / 차년(도) |
 | 이번 분기 / 지난 분기 | 당분기 / 전분기 |
+| 저 / 나 / 제 (written) | 본인 / 본인의 — see First person below |
 | 우리 회사 | 당사 (the reporting company), 본사 (headquarters, or the company in notices) |
 | 상대 회사 | 귀사 (when addressing), 동사 (third person, already named) |
 | 위의 / 아래의 | 상기 / 하기 |
 | 이 계약 | 동 계약, 본 계약 |
 | 하려고 합니다 | 할 예정입니다, 하고자 합니다 |
 | 알려드립니다 | 안내드립니다, 공시합니다 |
+
+### First person
+
+- The company speaks as 당사. When the source has an individual speaker (a CEO letter, a signed declaration, a certification, a resignation letter), written text uses **본인** for "I/me" and **본인의** for "my": "본인은 상기 내용이 사실임을 확인합니다."
+- Spoken text (a speech, remarks read aloud at a shareholders' meeting) uses 저 / 제 instead, since 본인 sounds stiff when spoken aloud.
+- "We" for a group of individuals (e.g. the signing directors) → 본인들, or the group's name (이사회, 감사위원회) when the source allows.
 
 10-K section names map to 사업보고서 conventions: Business → 사업의 내용, Risk Factors → 위험요인, MD&A → 경영진단 및 분석의견 (or 이사의 경영진단 및 분석의견), Financial Statements → 재무에 관한 사항.
 
@@ -39,12 +46,12 @@ Accounting terms: revenue → 매출액, operating income → 영업이익, net 
 ### Never
 
 - Abbreviations (YoY, QoQ, bp, 比, w/), English loanwords where a Korean term exists, emoji, exclamation marks.
-- Personal voice (저는, 제 생각에는). The company speaks as 당사.
+- 저 / 나 / 제 in written text (use 본인), and opinion phrasing such as 제 생각에는 (use 판단합니다, 사료됩니다).
 
 ## English (KO → EN)
 
 - SEC-filing English: third person ("the Company", "we" only if the source uses 당사 consistently as the narrator — follow the source document's convention), full sentences, no contractions.
-- 당사 → "the Company" (or "we" in an MD&A-style narrative), 금일 → "today" / the actual date, 상기 → "the foregoing" / "the above", 동 계약 → "the Agreement".
+- 당사 → "the Company" (or "we" in an MD&A-style narrative), 금일 → "today" / the actual date, 상기 → "the foregoing" / "the above", 본인 → "I" / "the undersigned" (in certifications), 동 계약 → "the Agreement".
 - Spell out "year-over-year", not "YoY". Use "fiscal year 2026", "the three months ended September 30, 2026".
 - Hedges map to filing hedges: -ㄹ 수 있습니다 → "may", -ㄹ 것으로 예상됩니다 → "is expected to".
 
@@ -59,6 +66,10 @@ Accounting terms: revenue → 매출액, operating income → 영업이익, net 
 > The Board of Directors approved the acquisition today, and the transaction is expected to close in the first quarter of next year.
 
 > 이사회는 금일 동 인수를 승인하였으며, 동 거래는 차년도 1분기 중 완료될 예정입니다.
+
+> I hereby certify that I have reviewed this annual report and that, to my knowledge, it does not contain any untrue statement of a material fact.
+
+> 본인은 본 사업보고서를 검토하였으며, 본인이 아는 범위 내에서 동 보고서에는 중요한 사항에 관한 허위의 기재가 없음을 확인합니다.
 
 **KO → EN**
 

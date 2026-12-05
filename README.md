@@ -4,7 +4,7 @@ An [Agent Skill](https://agentskills.io) for translating between English and Kor
 
 | Tone | Korean register | English register |
 |---|---|---|
-| **Business Formal** | 하십시오체 (-입니다/-합니다), 당사·금일·금년도·상기, 사업보고서 style | SEC filing / 10-K |
+| **Business Formal** | 하십시오체 (-입니다/-합니다), 당사·본인·금일·금년도·상기, 사업보고서 style | SEC filing / 10-K |
 | **Business Daily** | -입니다/-합니다 for spoken text and headlines, -이다/-하다 for reports, 개조식 (-으로 판단됨) for bullets; YoY, 전년比, 美 allowed | Business brief / sell-side note |
 | **Internet Casual** | 음슴체 (-임/-아님), ㅇㅇ/ㅇㅋ, internet vocabulary, addressed to a stranger, never 반말 | Casual internet English |
 
