@@ -32,7 +32,7 @@ Prefer Sino-Korean formal terms over everyday words.
 
 - The company speaks as 당사. When the source has an individual speaker (a CEO letter, a signed declaration, a certification, a resignation letter), written text uses **본인** for "I/me" and **본인의** for "my": "본인은 상기 내용이 사실임을 확인합니다."
 - Spoken text (a speech, remarks read aloud at a shareholders' meeting) uses 저 / 제 instead, since 본인 sounds stiff when spoken aloud.
-- "We" for a group of individuals (e.g. the signing directors) → 본인들, or the group's name (이사회, 감사위원회) when the source allows.
+- "We" for a group or entity → the entity's own term: 당사 for the company, 이사회, 감사위원회, 동 조합 and so on. If the entity's type is unknown, fall back to **본 사** (with the space): "본 사는 …". Never 본인들.
 
 10-K section names map to 사업보고서 conventions: Business → 사업의 내용, Risk Factors → 위험요인, MD&A → 경영진단 및 분석의견 (or 이사의 경영진단 및 분석의견), Financial Statements → 재무에 관한 사항.
 
