@@ -1,0 +1,67 @@
+# Business Formal
+
+The register of a 10-K, a DART 사업보고서, a board resolution, an official press release or a formal notice to shareholders. Impersonal, complete, precise. Nothing is abbreviated and nothing is casual.
+
+## Korean (EN → KO)
+
+### Endings
+
+- 하십시오체 throughout: **-입니다 / -합니다 / -습니다**.
+- Questions (rare): -입니까 / -습니까.
+- Lists and tables may use noun endings (-함, -있음) **only** inside table cells or numbered clauses of a contract; body text always ends in -니다.
+- Never -요 (해요체), never -다 (해라체) in body text, never 개조식.
+
+### Vocabulary
+
+Prefer Sino-Korean formal terms over everyday words.
+
+| Everyday | Formal |
+|---|---|
+| 오늘 / 내일 / 어제 | 금일 / 익일 / 전일 |
+| 올해 / 작년 / 내년 | 금년(도) / 전년(도) / 차년(도) |
+| 이번 분기 / 지난 분기 | 당분기 / 전분기 |
+| 우리 회사 | 당사 (the reporting company), 본사 (headquarters, or the company in notices) |
+| 상대 회사 | 귀사 (when addressing), 동사 (third person, already named) |
+| 위의 / 아래의 | 상기 / 하기 |
+| 이 계약 | 동 계약, 본 계약 |
+| 하려고 합니다 | 할 예정입니다, 하고자 합니다 |
+| 알려드립니다 | 안내드립니다, 공시합니다 |
+
+10-K section names map to 사업보고서 conventions: Business → 사업의 내용, Risk Factors → 위험요인, MD&A → 경영진단 및 분석의견 (or 이사의 경영진단 및 분석의견), Financial Statements → 재무에 관한 사항.
+
+Accounting terms: revenue → 매출액, operating income → 영업이익, net income → 당기순이익, consolidated → 연결기준, separate → 별도기준, fiscal year → 사업연도/회계연도.
+
+### Numbers
+
+- Use 원 with 백만원 or 억원 units as the document does; in tables, state the unit once: (단위: 백만원).
+- Thousands separators always. Percentages with 전년 대비 / 전년 동기 대비, never 比 or YoY.
+
+### Never
+
+- Abbreviations (YoY, QoQ, bp, 比, w/), English loanwords where a Korean term exists, emoji, exclamation marks.
+- Personal voice (저는, 제 생각에는). The company speaks as 당사.
+
+## English (KO → EN)
+
+- SEC-filing English: third person ("the Company", "we" only if the source uses 당사 consistently as the narrator — follow the source document's convention), full sentences, no contractions.
+- 당사 → "the Company" (or "we" in an MD&A-style narrative), 금일 → "today" / the actual date, 상기 → "the foregoing" / "the above", 동 계약 → "the Agreement".
+- Spell out "year-over-year", not "YoY". Use "fiscal year 2026", "the three months ended September 30, 2026".
+- Hedges map to filing hedges: -ㄹ 수 있습니다 → "may", -ㄹ 것으로 예상됩니다 → "is expected to".
+
+## Examples
+
+**EN → KO**
+
+> The Company's revenue for fiscal year 2026 increased 12% year-over-year to $4.2 billion, primarily driven by growth in our cloud segment.
+
+> 당사의 2026 사업연도 매출액은 전년 대비 12% 증가한 42억 달러를 기록하였으며, 이는 주로 클라우드 부문의 성장에 기인합니다.
+
+> The Board of Directors approved the acquisition today, and the transaction is expected to close in the first quarter of next year.
+
+> 이사회는 금일 동 인수를 승인하였으며, 동 거래는 차년도 1분기 중 완료될 예정입니다.
+
+**KO → EN**
+
+> 당사는 금일 이사회 결의를 통해 자기주식 취득을 결정하였습니다.
+
+> The Company's Board of Directors today resolved to acquire treasury shares.

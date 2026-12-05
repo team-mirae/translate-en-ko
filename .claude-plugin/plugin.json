@@ -1,0 +1,9 @@
+{
+  "name": "translate-en-ko",
+  "description": "English <-> Korean translation in three tones: Business Formal, Business Daily, Internet Casual.",
+  "version": "0.1.0",
+  "author": { "name": "Team Mirae" },
+  "repository": "https://github.com/team-mirae/translate-en-ko",
+  "license": "CC0-1.0",
+  "keywords": ["translation", "korean", "english", "localization"]
+}

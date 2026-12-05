@@ -1,0 +1,72 @@
+# Business Daily
+
+The register of working business writing: internal reports, 증권사 브리프, 일일 시황, executive summaries, news headlines, and anything read aloud in a meeting. Clear, compressed, professional. Formal in attitude, efficient in form.
+
+## Korean (EN → KO)
+
+### Endings depend on the medium
+
+| Medium | Ending | Example |
+|---|---|---|
+| Spoken text, scripts, emails to a person, headlines meant to be read aloud | **-입니다 / -합니다** | 3분기 영업이익은 전년 대비 15% 증가했습니다. |
+| Reports, briefs, memos, analysis body text | **-이다 / -하다** (해라체) | 3분기 영업이익은 전년 대비 15% 증가했다. |
+| Bullet points, summaries, slide text, key takeaways | **개조식** noun endings: -함, -임, -음, -예정, -필요, **-으로 판단됨**, -것으로 보임 | 3Q 영업이익 YoY +15%, 시장 기대치 상회한 것으로 판단됨 |
+
+Pick one per block and stay consistent: a report body is all -다, its bullet summary is all 개조식. Do not mix -다 and -니다 in one paragraph.
+
+News headlines follow headline grammar: drop the ending entirely and end on a noun or -ㄴ다 (e.g. "삼성전자, 3분기 영업익 15%↑", "美 연준, 기준금리 동결").
+
+### Abbreviations and compression (allowed)
+
+- YoY, QoQ, MoM, bp, %p, 1Q/2Q, 1H/2H, FY26, CAPEX, OPM, EPS, PER, PBR.
+- 전년比 / 전분기比, 영업익 (영업이익), 순익 (순이익), 매출 (매출액).
+- Hanja one-letter country names in headlines: 美, 中, 日, 韓, 獨, 英.
+- Arrows and symbols in bullets: ↑, ↓, →, +/-, vs.
+- Numbers compact: 4.2조원, 1,200억원, 15.3%.
+
+### Vocabulary
+
+Plain business Korean. Use 당사 / 동사 in analyst-style reports, 우리 회사 / 자사 in internal memos as the source implies. Avoid the heaviest Formal-only words (금일, 익일, 상기) unless the source is itself formal; 오늘 / 다음 날 / 위 내용 are fine.
+
+### Never
+
+- 해요체 (-요) anywhere.
+- Internet slang, emoji, exclamation marks.
+- Mixing endings within one block (see above).
+
+## English (KO → EN)
+
+- Business-brief English: Bloomberg / Reuters / sell-side note style. Short declarative sentences, active voice, numbers first.
+- Abbreviations allowed: YoY, QoQ, bp, 3Q26, FY26, EPS, guidance, consensus.
+- 개조식 bullets → terse English bullets without full sentences: "-으로 판단됨" → "We view this as …" in prose, or "Likely …" / "Appears …" in bullets.
+- Headlines → headline case or sentence case per the source medium, present tense ("Samsung 3Q operating profit up 15% YoY").
+- Contractions are fine in spoken text, avoided in written reports.
+
+## Examples
+
+**EN → KO (report body, -다)**
+
+> Third-quarter operating profit rose 15% year-over-year to 1.2 trillion won, beating consensus by 8%. We expect margins to remain under pressure in the fourth quarter due to higher input costs.
+
+> 3분기 영업이익은 전년 대비 15% 증가한 1.2조원으로 컨센서스를 8% 상회했다. 4분기에는 원가 상승으로 마진 압박이 지속될 것으로 전망한다.
+
+**EN → KO (개조식 summary)**
+
+> - Q3 beat: OP +15% YoY, 8% above consensus
+> - Margin pressure likely to persist in Q4
+
+> - 3Q 실적 서프라이즈: 영업익 YoY +15%, 컨센서스 8% 상회
+> - 4Q 원가 부담으로 마진 압박 지속될 것으로 판단됨
+
+**EN → KO (spoken / headline)**
+
+> The Fed held rates steady today.
+
+> 미국 연준이 오늘 기준금리를 동결했습니다. (headline: 美 연준, 기준금리 동결)
+
+**KO → EN**
+
+> 2Q 수출 회복세 뚜렷, 하반기 반도체 업황 개선 가능성 높은 것으로 판단됨
+
+> - 2Q exports recovering clearly
+> - Semiconductor cycle likely to improve in 2H
