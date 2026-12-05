@@ -27,6 +27,8 @@ Translate English ↔ Korean in a chosen tone. The tone decides vocabulary, sent
 
 **Read the matching reference file before translating.** Each has the rules, word lists and worked examples for both directions. Do not load the other two.
 
+For longer or harder texts, also read one or two example pairs from `examples/<tone>/` (e.g. `examples/business-daily/`). Files with the same name are translations of each other: `filename.en.md` and `filename.ko.md`. Pick the pair closest to the source in genre; do not load the whole folder.
+
 ## 3. Translate
 
 - Translate meaning, not words. Restructure sentences into natural target-language order; Korean is not English with the words swapped.

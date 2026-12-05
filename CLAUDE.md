@@ -11,6 +11,10 @@ skills/translate-en-ko/
     business-formal.md         # 10-K / 사업보고서 register
     business-daily.md          # business brief register
     internet-casual.md         # 음슴체 community register
+  examples/
+    business-formal/           # paired texts: <name>.en.md + <name>.ko.md
+    business-daily/
+    internet-casual/
 ```
 
 ## Conventions
@@ -18,6 +22,7 @@ skills/translate-en-ko/
 - `SKILL.md` stays short and tone-agnostic. Anything specific to one tone goes in that tone's reference file, so an agent loads only the tone it needs.
 - Every reference file has the same sections in the same order: register description, Korean (Endings, Vocabulary, Never), English, Examples. Keep them parallel when editing.
 - Examples are the spec. When you change a rule, add or update an example that shows it, in both directions where it applies.
+- Example pairs in `examples/<tone>/` are full-length texts. Each pair shares a name: `<name>.en.md` and `<name>.ko.md`, lowercase kebab-case, named for the genre (e.g. `quarterly-earnings-brief`). Never add one half without the other. Remove a folder's `.gitkeep` once it has a pair.
 - Korean examples must be natural text a native writer of that register would produce. If unsure, flag it in the PR rather than guessing.
 - The tone names (Business Formal, Business Daily, Internet Casual) are the public interface. Do not rename them; add aliases in the `SKILL.md` table instead.
 - Keep the skill `description` frontmatter under 1024 characters; it is what agents see before loading the skill.
