@@ -1,6 +1,6 @@
 # translate-en-ko
 
-An agent skill for translating between English and Korean in one of three tones.
+An agent skill for translating between English and Korean in one of three tones. See [INFO.md](INFO.md) for more info.
 
 | Tone | Korean register | English register |
 |---|---|---|

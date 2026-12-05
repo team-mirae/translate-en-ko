@@ -1,6 +1,6 @@
 # translate-en-ko
 
-An Agent Skill for English ↔ Korean translation in three tones. `AGENTS.md` and `GEMINI.md` are symlinks to this file; edit only `CLAUDE.md`.
+An Agent Skill for English ↔ Korean translation in three tones. `AGENTS.md` and `GEMINI.md` are symlinks to this file; edit only `CLAUDE.md`. See `INFO.md` for who may contribute.
 
 ## Layout
 
