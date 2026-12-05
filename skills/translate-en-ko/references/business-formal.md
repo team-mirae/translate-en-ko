@@ -38,6 +38,18 @@ Prefer Sino-Korean formal terms over everyday words.
 
 Accounting terms: revenue → 매출액, operating income → 영업이익, net income → 당기순이익, consolidated → 연결기준, separate → 별도기준, fiscal year → 사업연도/회계연도.
 
+### Opinions and stance: indirect
+
+State the company's views indirectly. Frame the subject with -의 경우, turn the claim into a noun clause (-ㄴ 것으로), and use an ongoing verb (-하고 있습니다) rather than a flat assertion.
+
+| Direct (avoid) | Indirect (prefer) |
+|---|---|
+| 당사는 수요가 회복될 것이라고 판단합니다. | 당사의 경우 수요가 회복될 것으로 판단하고 있습니다. |
+| 당사는 이 리스크가 크지 않다고 봅니다. | 당사의 경우 동 리스크가 크지 않은 것으로 보고 있습니다. |
+| 이 거래는 주주가치를 높입니다. | 동 거래는 주주가치 제고에 기여할 것으로 기대하고 있습니다. |
+
+Facts stay plain and direct ("매출액은 12% 증가하였습니다"); only opinions, expectations and judgments go indirect.
+
 ### Numbers
 
 - Use 원 with 백만원 or 억원 units as the document does; in tables, state the unit once: (단위: 백만원).
@@ -53,6 +65,7 @@ Accounting terms: revenue → 매출액, operating income → 영업이익, net 
 - SEC-filing English: third person ("the Company", "we" only if the source uses 당사 consistently as the narrator — follow the source document's convention), full sentences, no contractions.
 - 당사 → "the Company" (or "we" in an MD&A-style narrative), 금일 → "today" / the actual date, 상기 → "the foregoing" / "the above", 본인 → "I" / "the undersigned" (in certifications), 동 계약 → "the Agreement".
 - Spell out "year-over-year", not "YoY". Use "fiscal year 2026", "the three months ended September 30, 2026".
+- Opinions go **direct** in English, even though the Korean is indirect: "당사의 경우 ~인 것으로 판단하고 있습니다" → "The Company is in alignment with [opinion]." / "The Company believes [opinion]." Do not carry over "in the case of the Company" or "is judging that".
 - Hedges map to filing hedges: -ㄹ 수 있습니다 → "may", -ㄹ 것으로 예상됩니다 → "is expected to".
 
 ## Examples
@@ -71,7 +84,16 @@ Accounting terms: revenue → 매출액, operating income → 영업이익, net 
 
 > 본인은 본 사업보고서를 검토하였으며, 본인이 아는 범위 내에서 동 보고서에는 중요한 사항에 관한 허위의 기재가 없음을 확인합니다.
 
+> The Company believes that demand will recover in the second half of the year.
+
+> 당사의 경우 하반기 중 수요가 회복될 것으로 판단하고 있습니다.
+
 **KO → EN**
+
+> 당사의 경우 동 규제 변화가 사업에 미치는 영향은 제한적인 것으로 판단하고 있습니다.
+
+> The Company is in alignment with the view that the regulatory change will have a limited impact on its business.
+
 
 > 당사는 금일 이사회 결의를 통해 자기주식 취득을 결정하였습니다.
 

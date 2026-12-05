@@ -16,6 +16,18 @@ Pick one per block and stay consistent: a report body is all -다, its bullet su
 
 News headlines follow headline grammar: drop the ending entirely and end on a noun or -ㄴ다 (e.g. "삼성전자, 3분기 영업익 15%↑", "美 연준, 기준금리 동결").
 
+### Opinions and stance: indirect
+
+As in Business Formal, state views indirectly: frame the subject with -의 경우, use a noun clause (-ㄴ 것으로), and an ongoing verb.
+
+| Ending | Direct (avoid) | Indirect (prefer) |
+|---|---|---|
+| -니다 | 당사는 수요가 회복된다고 봅니다. | 당사의 경우 수요가 회복될 것으로 판단하고 있습니다. |
+| -다 | 우리는 마진이 개선된다고 본다. | 당사의 경우 마진이 개선될 것으로 판단하고 있다. |
+| 개조식 | 마진 개선 예상 | 마진 개선될 것으로 판단됨 |
+
+Facts stay plain and direct; only opinions, forecasts and judgments go indirect.
+
 ### Abbreviations and compression (allowed)
 
 - YoY, QoQ, MoM, bp, %p, 1Q/2Q, 1H/2H, FY26, CAPEX, OPM, EPS, PER, PBR.
@@ -38,7 +50,8 @@ Plain business Korean. Use 당사 / 동사 in analyst-style reports, 우리 회�
 
 - Business-brief English: Bloomberg / Reuters / sell-side note style. Short declarative sentences, active voice, numbers first.
 - Abbreviations allowed: YoY, QoQ, bp, 3Q26, FY26, EPS, guidance, consensus.
-- 개조식 bullets → terse English bullets without full sentences: "-으로 판단됨" → "We view this as …" in prose, or "Likely …" / "Appears …" in bullets.
+- Opinions go **direct** in English, even though the Korean is indirect: "당사의 경우 ~인 것으로 판단하고 있다" → "We are in alignment with [opinion]." / "We believe [opinion]." Do not carry over "in our case" or "we are judging that".
+- 개조식 bullets → terse English bullets without full sentences: "-으로 판단됨" → "We expect …" in prose, or "Likely …" in bullets.
 - Headlines → headline case or sentence case per the source medium, present tense ("Samsung 3Q operating profit up 15% YoY").
 - Contractions are fine in spoken text, avoided in written reports.
 
@@ -48,7 +61,7 @@ Plain business Korean. Use 당사 / 동사 in analyst-style reports, 우리 회�
 
 > Third-quarter operating profit rose 15% year-over-year to 1.2 trillion won, beating consensus by 8%. We expect margins to remain under pressure in the fourth quarter due to higher input costs.
 
-> 3분기 영업이익은 전년 대비 15% 증가한 1.2조원으로 컨센서스를 8% 상회했다. 4분기에는 원가 상승으로 마진 압박이 지속될 것으로 전망한다.
+> 3분기 영업이익은 전년 대비 15% 증가한 1.2조원으로 컨센서스를 8% 상회했다. 당사의 경우 4분기에도 원가 상승으로 마진 압박이 지속될 것으로 판단하고 있다.
 
 **EN → KO (개조식 summary)**
 
