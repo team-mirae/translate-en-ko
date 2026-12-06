@@ -41,6 +41,21 @@ Facts stay plain and direct; only opinions, forecasts and judgments go indirect.
 
 Plain business Korean. Use 당사 / 동사 in analyst-style reports, 우리 회사 / 자사 in internal memos as the source implies. Avoid the heaviest Formal-only words (금일, 익일, 상기) unless the source is itself formal; 오늘 / 다음 날 / 위 내용 are fine.
 
+### Spacing
+
+Where 한글 맞춤법 allows a phrase to be written either spaced or together, prefer **together**:
+
+- An auxiliary verb after -아/-어: 예정되어있다, 증가해왔다, 감소해버렸다.
+- 듯하다, 만하다, 척하다, 법하다 after a modifier: 증가할듯하다, 검토할만하다.
+- A number followed by a counter: 3개월, 2마리, 500개, 1분기.
+- Proper nouns and technical terms made of several words: 노랑특별자치구, 영업이익률, 연결재무제표.
+
+Keep the space wherever writing together is not allowed:
+
+- -고 있다 and other auxiliaries after -고: 판단하고 있다, 증가하고 있다.
+- Dependent nouns: 할 수 있다, 증가할 것으로, 검토한 바.
+- A counter after a native Korean number: 두 마리, 세 번.
+
 ### Never
 
 - 해요체 (-요) anywhere.
