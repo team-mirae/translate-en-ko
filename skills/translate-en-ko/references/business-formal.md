@@ -1,6 +1,11 @@
 # Business Formal
 
-The register of a 10-K, a DART 사업보고서, a board resolution, an official press release or a formal notice to shareholders. Impersonal, complete, precise. Nothing is abbreviated and nothing is casual.
+The register of a 10-K, a DART 사업보고서, a board resolution, an official press release or a formal notice to shareholders. Impersonal, complete, precise, never casual.
+
+Two settings within the register differ on compression:
+
+- **Statutory text** (the body of a 10-K or 사업보고서, contracts, resolutions, certifications): nothing is abbreviated.
+- **Investor-facing text and headings** (press releases, shareholder letters, annual-report highlights, IR material, section headings anywhere): standard financial abbreviations and headline grammar are allowed, as listed below.
 
 ## Korean (EN → KO)
 
@@ -10,6 +15,7 @@ The register of a 10-K, a DART 사업보고서, a board resolution, an official 
 - Questions (rare): -입니까 / -습니까.
 - Lists and tables may use noun endings (-함, -있음) **only** inside table cells or numbered clauses of a contract; body text always ends in -니다.
 - Never -요 (해요체), never -다 (해라체) in body text, never 개조식.
+- Headings may use headline grammar: a noun phrase with signed figures, no ending. "매출액 전년비 +500%, 영업이익 전년비 +700%".
 
 ### Vocabulary
 
@@ -48,24 +54,29 @@ State the company's views indirectly. Frame the subject with -의 경우, turn t
 | 당사는 이 리스크가 크지 않다고 봅니다. | 당사의 경우 동 리스크가 크지 않은 것으로 보고 있습니다. |
 | 이 거래는 주주가치를 높입니다. | 동 거래는 주주가치 제고에 기여할 것으로 기대하고 있습니다. |
 
+Impersonal forecast forms are already indirect and fine as they are: -ㄹ 전망입니다, -ㄹ 것으로 예상됩니다, -ㄹ 것으로 기대됩니다 ("이 성장세는 … 지속될 전망입니다").
+
 Facts stay plain and direct ("매출액은 12% 증가하였습니다"); only opinions, expectations and judgments go indirect.
 
 ### Numbers
 
 - Use 원 with 백만원 or 억원 units as the document does; in tables, state the unit once: (단위: 백만원).
 - Write amounts with Arabic numerals before the scale word: **1만원**, 1억원, 1천만원, 1조원. If an amount is written in Hangul, a leading one is always spelled out: **일만원**, 일억원, 일천만원, 일조원 — never 만원, 억원, 천만원 alone for "10,000 won", "100 million won", etc. Bare scale words are only for units, as in (단위: 백만원) or 억원 단위.
-- Thousands separators always. Percentages with 전년 대비 / 전년 동기 대비, never 比 or YoY.
+- Thousands separators always.
+- Percentages: 전년 대비 / 전년 동기 대비 in statutory text. Investor-facing text and headings may shorten to **전년비** and use signed figures (+500%). Never 比 or YoY in Korean.
 
 ### Never
 
-- Abbreviations (YoY, QoQ, bp, 比, w/), English loanwords where a Korean term exists, emoji, exclamation marks.
+- Abbreviations in statutory text (전년비, YoY, QoQ, bp, w/), and 比 anywhere.
+- English loanwords for everyday words that have a plain Korean equivalent. Established business and product terms are fine, especially as part of the company's own product vocabulary: 솔루션, 플랫폼, 온보딩, 컨설팅, 파트너, 라인.
+- Emoji, exclamation marks.
 - 저 / 나 / 제 in written text (use 본인), and opinion phrasing such as 제 생각에는 (use 판단합니다, 사료됩니다).
 
 ## English (KO → EN)
 
-- SEC-filing English: third person ("the Company", "we" only if the source uses 당사 consistently as the narrator — follow the source document's convention), full sentences, no contractions.
+- SEC-filing English: full sentences, no contractions. The company is "the Company" as a subject; "we" / "our" may appear alongside it, as in real 10-Ks that define Orange Research, Inc. ("the Company," "we," "our"). Both may render 당사.
 - 당사 → "the Company" (or "we" in an MD&A-style narrative), 금일 → "today" / the actual date, 상기 → "the foregoing" / "the above", 본인 → "I" / "the undersigned" (in certifications), 동 계약 → "the Agreement".
-- Spell out "year-over-year", not "YoY". Use "fiscal year 2026", "the three months ended September 30, 2026".
+- Statutory text spells out "year-over-year", "fiscal year 2026", "the three months ended September 30, 2026". Investor-facing text and headings may use YoY, FY2026, Q1, and headline grammar ("Revenue up 500%, Operating Income up 700%").
 - Opinions go **direct** in English, even though the Korean is indirect: "당사의 경우 ~인 것으로 판단하고 있습니다" → "The Company is in alignment with [opinion]." / "The Company believes [opinion]." Do not carry over "in the case of the Company" or "is judging that".
 - Hedges map to filing hedges: -ㄹ 수 있습니다 → "may", -ㄹ 것으로 예상됩니다 → "is expected to".
 
