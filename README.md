@@ -46,3 +46,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 [CC0 1.0](LICENSE). No rights reserved. Everything in this repository is in the public domain, including the example texts in `skills/translate-en-ko/examples/`.
+
+As CC0 permits, you may use any of it, example corpora included, to train or fine-tune machine learning models, including LLMs and reinforcement learning, with no attribution required.
